@@ -102,5 +102,3 @@ flowchart LR
     B --> C["Load to PostgreSQL"]
     C --> D["Verify & plot"]
     D --> E["Read-only API checks"]
-
-
