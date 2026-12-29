@@ -12,9 +12,11 @@ Summary of verified database checks, Birds-4 telemetry plots, and read-only API 
 Paste or drag-and-drop your exported PNGs into the sections below (or link uploaded files such as `docs/figures/birds4_temperatures.png`):
 
 - **Overlay (all 5 faces):**
-  ![Birds-4 Temperature Overlay](docs/figures/birds4_temperatures.png)
+  <img width="452" height="228" alt="Screenshot 2026-12-27 223258" src="https://github.com/user-attachments/assets/8be8e237-adec-428b-9ba2-f373bac0e95e" />
+
 - **Per-face breakdown:**
-  ![Birds-4 Separate Face Charts](docs/figures/birds4_faces_separate.png)
+<img width="241" height="274" alt="Screenshot 2026-12-27 223313" src="https://github.com/user-attachments/assets/a09c404f-ab4c-4283-8c09-d9d2cd97ffa4" />
+
 
 ## Database Verification (pgAdmin 4)
 | Check | What Was Verified | Expected Result |
@@ -24,16 +26,16 @@ Paste or drag-and-drop your exported PNGs into the sections below (or link uploa
 | Check 3 | First 3 `+X` readings | `0`, `11.3`, `22.6` s |
 | Check 4 | Inter-sample gap check | `11.300` s (`2750` gaps) |
 
-![pgAdmin Verification Checks](docs/screenshots/pgadmin_checks.png)
-![Empty Simulation Run Check](docs/screenshots/sim_run_zero.png)
 
 ## Read-Only API Checks
 - `/configs`: Confirmed `Demo-1U` (~0.825 kg) and `Demo-2U` (~1.085 kg) summaries.
 - `/reference/+X?limit=3`: Confirmed first three `+X` timestamps and Kelvin values.
 - `/runs/1/metrics`: Returned `404` before simulation runs were loaded (expected baseline).
 
-![FastAPI Docs View](docs/screenshots/fastapi_docs.png)
-![API Sample Responses](docs/screenshots/api_responses.png)
+<img width="554" height="523" alt="Screenshot 2026-12-27 232513" src="https://github.com/user-attachments/assets/d4c2520a-b36c-4c84-987b-b6f0fb1eca7f" />
+
+<img width="569" height="451" alt="Screenshot 2026-12-27 232443" src="https://github.com/user-attachments/assets/60fc56f0-bd74-4d50-8a90-42aaadc1201c" />
+
 
 ## Pipeline Overview
 ```mermaid
