@@ -99,14 +99,4 @@ flowchart LR
     C --> D["Verify & plot"]
     D --> E["Read-only API checks"]
 
-```
 
-```
-
-<ElicitationsGroup message="If you want to tailor this README further:">
-  <Elicitation label="Shorten for GitHub About box" query="Condense that CubeSat repository description to fit GitHub's character limit cleanly."/>
-  <Elicitation label="Add exact Kelvin table" query="Fill in the exact per-face min_k and max_k table rows for the README markdown."/>
-  <Elicitation label="Add Project 2 placeholder" query="Add a clean Project 2 simulation results section to the README template."/>
-</ElicitationsGroup>
-
-```
