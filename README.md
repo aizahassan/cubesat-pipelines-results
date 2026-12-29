@@ -11,9 +11,13 @@ Summary of verified database checks, Birds-4 telemetry plots, and read-only API 
 ## Telemetry Plots
 
 - **Overlay (all 5 faces):**
-  <img width="452" height="228" alt="Screenshot 2026-12-27 223258" src="https://github.com/user-attachments/assets/8be8e237-adec-428b-9ba2-f373bac0e95e" />
+
+
+   <img width="452" height="228" alt="Screenshot 2026-12-27 223258" src="https://github.com/user-attachments/assets/8be8e237-adec-428b-9ba2-f373bac0e95e" />
 
 - **Per-face breakdown:**
+
+- 
 <img width="241" height="274" alt="Screenshot 2026-12-27 223313" src="https://github.com/user-attachments/assets/a09c404f-ab4c-4283-8c09-d9d2cd97ffa4" />
 
 
