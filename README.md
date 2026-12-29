@@ -9,7 +9,6 @@ Summary of verified database checks, Birds-4 telemetry plots, and read-only API 
 - **Simulation state:** `simulation_run` confirmed empty (`count = 0`) prior to Project 2.
 
 ## Telemetry Plots
-Paste or drag-and-drop your exported PNGs into the sections below (or link uploaded files such as `docs/figures/birds4_temperatures.png`):
 
 - **Overlay (all 5 faces):**
   <img width="452" height="228" alt="Screenshot 2026-12-27 223258" src="https://github.com/user-attachments/assets/8be8e237-adec-428b-9ba2-f373bac0e95e" />
